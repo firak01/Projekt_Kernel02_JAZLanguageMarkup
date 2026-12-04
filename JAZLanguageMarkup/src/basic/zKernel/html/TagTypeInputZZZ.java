@@ -5,7 +5,7 @@ import org.jdom.Element;
 import basic.zKernel.IKernelZZZ;
 import basic.zKernel.KernelZZZ;
 import basic.zBasic.ExceptionZZZ;
-import basic.zBasic.reflection.ReflectCodeZZZ;
+import basic.zBasic.reflection.code.ReflectCodeZZZ;
 
 /**This tag describes a input-tag in html.
  * @author 0823
