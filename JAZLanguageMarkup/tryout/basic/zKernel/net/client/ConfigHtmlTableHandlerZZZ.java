@@ -58,7 +58,7 @@ public class ConfigHtmlTableHandlerZZZ  extends AbstractKernelConfigZZZ{
 	}
 	
 	@Override
-	public String getRepoProjectNameDefault() throws ExceptionZZZ {
+	public String getRepositoryProjectNameDefault() throws ExceptionZZZ {
 		return ConfigHtmlTableHandlerZZZ.sPROJECT_DIRECTORY;
 	}
 }
